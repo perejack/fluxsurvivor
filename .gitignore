@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+
+# Local env
+.env
+.env.*
+netlify/.env
+netlify/.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.DS_Store
