@@ -3,7 +3,7 @@ import type { Handler } from '@netlify/functions'
 const PFLUX_STK_URL = process.env.PFLUX_STK_URL || 'https://api.pesaflux.co.ke/v1/initiatestk'
 // Defaults hardcoded for testing as requested; override with env vars in production
 const PFLUX_API_KEY = process.env.PFLUX_API_KEY || 'PSFYxLBoRV9'
-const PFLUX_ACCOUNT_EMAIL = process.env.PFLUX_ACCOUNT_EMAIL || 'perejack659@gmail.com'
+const PFLUX_ACCOUNT_EMAIL = process.env.PFLUX_ACCOUNT_EMAIL || 'frankyfreaky103@gmail.com'
 
 export const handler: Handler = async (event) => {
   if (event.httpMethod === 'OPTIONS') {
